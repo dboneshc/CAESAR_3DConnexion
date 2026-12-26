@@ -1,0 +1,7 @@
+# Local toolbar coordinates and batch launchers
+*.json
+*.bat
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
